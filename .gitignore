@@ -1,0 +1,8 @@
+.env
+.env.*
+!.env.example
+*.zip
+__pycache__/
+*.pyc
+.DS_Store
+reports/generated_*.md

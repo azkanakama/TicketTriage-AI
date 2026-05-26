@@ -1,0 +1,7 @@
+{
+  "billing": "billing-team",
+  "auth-issue": "identity-team",
+  "bug-report": "platform-team",
+  "feature-request": "product-team",
+  "integration": "platform-team"
+}

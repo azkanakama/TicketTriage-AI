@@ -1,0 +1,37 @@
+[
+  {
+    "id": "TKT-1031",
+    "subject": "Charged twice this month",
+    "body": "Hi I see two identical charges on my card today. Please refund."
+  },
+  {
+    "id": "TKT-1042",
+    "subject": "Cannot log in",
+    "body": "Password reset email never arrived. Tried 3 times."
+  },
+  {
+    "id": "TKT-1047",
+    "subject": "Where is my invoice",
+    "body": "Need PDF invoice for last month for accounting."
+  },
+  {
+    "id": "TKT-1051",
+    "subject": "Please add dark mode",
+    "body": "Eyes hurt at night, would love a dark theme."
+  },
+  {
+    "id": "TKT-1058",
+    "subject": "Webhook 500s",
+    "body": "Our /events webhook is returning 500 since 14:00 UTC."
+  },
+  {
+    "id": "TKT-1062",
+    "subject": "Export stuck",
+    "body": "CSV export job has been queued for 45 minutes."
+  },
+  {
+    "id": "TKT-1067",
+    "subject": "SAML SSO loop",
+    "body": "Users get bounced between IdP and our app."
+  }
+]

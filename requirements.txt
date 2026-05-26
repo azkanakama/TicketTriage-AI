@@ -1,0 +1,2 @@
+# Standard library only for the public demo. No external runtime dependencies.
+# Real MiMo integration would add httpx and pydantic.

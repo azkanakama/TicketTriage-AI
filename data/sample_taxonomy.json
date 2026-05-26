@@ -1,0 +1,10 @@
+{
+  "intents": [
+    "billing",
+    "auth-issue",
+    "feature-request",
+    "bug-report",
+    "integration",
+    "other"
+  ]
+}
